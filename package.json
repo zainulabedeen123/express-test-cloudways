@@ -1,0 +1,17 @@
+{
+  "name": "cloudways-test-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js test application for Cloudways deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["nodejs", "express", "cloudways"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
